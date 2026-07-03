@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Truck Crane Bandung Barat - Raja Crane</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Jasa Rental Truck Crane Bandung Barat Terpercaya. Solusi alat berat lincah untuk konstruksi, pabrik, dan infrastruktur di Bandung Barat & Jawa Barat. Hubungi CS Ibu Ayu.">
+    <meta name="keywords" content="rental truck crane Bandung Barat, sewa crane untuk konstruksi, rental crane proyek gedung, sewa crane untuk pabrik, sewa crane bongkar muat, sewa crane pemasangan mesin, rental crane untuk infrastruktur, sewa crane di kawasan industri, sewa crane untuk manufaktur, rental crane pergudangan, sewa crane 10 ton, rental crane 25 ton, sewa crane 50 ton, sewa mini crane 5 ton, rental crane 100 ton, sewa truck crane 8 ton, sewa crane besar 75 ton, rental mobile crane 20 ton, sewa crane, rental crane, jasa sewa crane, penyewaan crane, rental alat berat crane, sewa mobile crane, rental truck crane, sewa crane terdekat, harga sewa crane, sewa crane per jam, sewa crane harian, sewa crane bulanan">
+    <meta name="author" content="Raja Crane">
+    <meta name="googlebot" content="index, follow">
+    <meta name="rating" content="general">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bjexpose.com/raja-crane/">
+    <meta property="og:title" content="Rental Truck Crane Bandung Barat - Raja Crane">
+    <meta property="og:description" content="Solusi rental truck crane profesional di Bandung Barat. Armada modern, operator berpengalaman, harga kompetitif.">
+    <meta property="og:image" content="https://blessconindonesia.com/app/image/crane.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bjexpose.com/raja-crane/">
+    <meta property="twitter:title" content="Rental Truck Crane Bandung Barat - Raja Crane">
+    <meta property="twitter:description" content="Solusi rental truck crane profesional di Bandung Barat.">
+    <meta property="twitter:image" content="https://blessconindonesia.com/app/image/crane.webp">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Raja Crane - Sewa Crane Bandung Barat",
+      "image": "https://blessconindonesia.com/app/image/logo-crane.webp",
+      "telephone": "+6285641990332",
+      "url": "https://bjexpose.com/raja-crane/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. A.H. Nasution No. 57",
+        "addressLocality": "Bandung",
+        "addressRegion": "Jawa Barat",
+        "addressCountry": "ID"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-6.8456",
+        "longitude": "107.5283"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F59E0B', // Amber 500
+                        secondary: '#1E293B', // Slate 800
+                        accent: '#3B82F6', // Blue 500
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.15/400.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.15/700.css">
+
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    
+    <!-- Babel for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            transition: all 0.3s ease;
+            animation: pulse-green 2s infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: #128C7E;
+        }
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        .tooltip {
+            visibility: hidden;
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 5px 10px;
+            position: absolute;
+            z-index: 1;
+            bottom: 125%;
+            left: 50%;
+            margin-left: -60px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            white-space: nowrap;
+        }
+        .whatsapp-float:hover .tooltip {
+            visibility: visible;
+            opacity: 1;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        /* Custom scrollbar for article */
+        .prose-custom::-webkit-scrollbar {
+            width: 8px;
+        }
+        .prose-custom::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .prose-custom::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .prose-custom::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        // --- SVG Icons ---
+        const PhoneIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+        );
+
+        const MapPinIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+            </svg>
+        );
+
+        const ClockIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+            </svg>
+        );
+
+        const CheckCircleIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+        );
+
+        const TruckIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <rect x="1" y="3" width="15" height="13"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+        );
+
+        const MenuIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        );
+
+        const XIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        );
+
+        const ChevronDownIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+                <polyline points="6 9 12 15 18 9"/>
+            </svg>
+        );
+
+        const StarIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" className={className}>
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+        );
+
+        const WhatsAppIcon = ({ size = 24, className = "" }) => (
+            <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" className={className}>
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+        );
+
+        // --- Components ---
+
+        const Navbar = () => {
+            const [isOpen, setIsOpen] = useState(false);
+            const [scrolled, setScrolled] = useState(false);
+
+            useEffect(() => {
+                const handleScroll = () => setScrolled(window.scrollY > 20);
+                window.addEventListener('scroll', handleScroll);
+                return () => window.removeEventListener('scroll', handleScroll);
+            }, []);
+
+            return (
+                <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg py-3' : 'bg-transparent py-5'}`}>
+                    <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">
+                        <div className="flex items-center gap-2">
+                            <img src="https://blessconindonesia.com/app/image/logo-crane.webp" alt="Raja Crane Logo" className="h-10 w-auto object-contain" />
+                            <span className={`text-xl md:text-2xl font-bold ${scrolled ? 'text-secondary' : 'text-white'} tracking-tight hidden sm:block`}>RAJA CRANE</span>
+                        </div>
+                        
+                        <div className="hidden md:flex items-center gap-8">
+                            {['Beranda', 'Tentang', 'Layanan', 'Area', 'Artikel', 'Kontak'].map((item) => (
+                                <a key={item} href={`#${item.toLowerCase()}`} className={`font-medium hover:text-primary transition-colors ${scrolled ? 'text-slate-600' : 'text-white/90'}`}>
+                                    {item}
+                                </a>
+                            ))}
+                            <a href="https://wa.me/6285641990332" className="bg-primary hover:bg-amber-600 text-white px-6 py-2.5 rounded-full font-semibold transition-all shadow-md hover:shadow-lg flex items-center gap-2">
+                                <PhoneIcon size={18} /> Hubungi Kami
+                            </a>
+                        </div>
+
+                        <button onClick={() => setIsOpen(!isOpen)} className="md:hidden text-primary focus:outline-none">
+                            {isOpen ? <XIcon size={28} className={scrolled ? 'text-secondary' : 'text-white'} /> : <MenuIcon size={28} className={scrolled ? 'text-secondary' : 'text-white'} />}
+                        </button>
+                    </div>
+
+                    {isOpen && (
+                        <div className="md:hidden absolute top-full left-0 w-full bg-white shadow-xl border-t border-slate-100 py-4 px-4 flex flex-col gap-4">
+                            {['Beranda', 'Tentang', 'Layanan', 'Area', 'Artikel', 'Kontak'].map((item) => (
+                                <a key={item} href={`#${item.toLowerCase()}`} onClick={() => setIsOpen(false)} className="text-slate-700 font-medium py-2 border-b border-slate-50 hover:text-primary">
+                                    {item}
+                                </a>
+                            ))}
+                            <a href="https://wa.me/6285641990332" className="bg-primary text-white text-center py-3 rounded-lg font-bold">
+                                Chat WhatsApp
+                            </a>
+                        </div>
+                    )}
+                </nav>
+            );
+        };
+
+        const Hero = () => {
+            return (
+                <section id="beranda" className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+                    <div className="absolute inset-0 z-0">
+                        <img 
+                            src="https://blessconindonesia.com/app/image/crane.webp" 
+                            alt="Rental Truck Crane Bandung Barat" 
+                            className="w-full h-full object-cover"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-slate-900/40"></div>
+                    </div>
+
+                    <div className="container mx-auto px-4 md:px-6 relative z-10 text-white pt-20">
+                        <div className="max-w-4xl animate-fade-in-up">
+                            <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-sm border border-primary/30 rounded-full px-4 py-1.5 mb-6">
+                                <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                                <span className="text-primary font-semibold text-sm uppercase tracking-wider">Ready Stock 24/7</span>
+                            </div>
+                            <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                                Rental Truck Crane Bandung Barat <br/>
+                                <span className="text-primary">Solusi Alat Berat Terpercaya</span>
+                            </h1>
+                            <p className="text-lg md:text-xl text-slate-200 mb-8 leading-relaxed max-w-2xl">
+                                Melayani rental truck crane untuk konstruksi, pabrik, dan infrastruktur di Bandung Barat, Lembang, dan seluruh Jawa Barat. Armada terawat, operator bersertifikat.
+                            </p>
+                            <div className="flex flex-col sm:flex-row gap-4">
+                                <a href="https://wa.me/6285641990332?text=Halo%20Ibu%20Ayu,%20saya%20tertarik%20rental%20truck%20crane%20di%20Bandung%20Barat" className="bg-primary hover:bg-amber-600 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-primary/50 flex items-center justify-center gap-2">
+                                    <PhoneIcon size={20} /> Hubungi Ibu Ayu
+                                </a>
+                                <a href="#layanan" className="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg transition-all flex items-center justify-center">
+                                    Lihat Layanan
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const About = () => {
+            return (
+                <section id="tentang" className="py-20 bg-white">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                            <div>
+                                <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-6">Tentang Raja Crane</h2>
+                                <div className="space-y-4 text-slate-600 leading-relaxed text-lg">
+                                    <p>
+                                        <strong>Raja Crane</strong> merupakan penyedia jasa penyewaan Crane untuk keperluan konstruksi anda. Sebagaimana anda ketahui fungsi Crane sebagai alat pengangkut material termasuk di dalam kategori alat pengangkut material karena alat ini dapat mengangkut material secara vertikal dan kemudian memindahkannya sehingga pekerjaan konstruksi anda dapat terbantu.
+                                    </p>
+                                    <p>
+                                        Kami menyediakan anda solusi penyewaan Crane dengan harga yang bersaing. Bagi anda yang sedang membuat gedung ataupun konstruksi lainnya, Raja Crane siap membantu anda menyediakan Crane. Raja Crane menyediakan berbagai macam jenis Crane untuk membantu segala keperluan anda.
+                                    </p>
+                                    <div className="bg-slate-50 p-6 rounded-xl border-l-4 border-primary mt-6">
+                                        <h4 className="font-bold text-secondary mb-2">Legalitas Perusahaan</h4>
+                                        <ul className="space-y-2 text-sm">
+                                            <li><strong>Nama:</strong> Raja Crane</li>
+                                            <li><strong>Bentuk:</strong> Penyewaan Mobil Crane</li>
+                                            <li><strong>Bidang:</strong> Jasa Sewa Crane</li>
+                                            <li><strong>Office Marketing:</strong> Jl. A.H. Nasution No. 57 Bandung</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="relative">
+                                <div className="absolute -inset-4 bg-primary/20 rounded-2xl transform rotate-3"></div>
+                                <img src="https://blessconindonesia.com/app/image/crane.webp" alt="Tentang Raja Crane" className="relative rounded-2xl shadow-xl w-full object-cover" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const Services = () => {
+            const services = [
+                { title: "Proyek Konstruksi Gedung", desc: "Mengangkat material seperti baja ringan, kolom beton pracetak, panel kaca fasad, AC sentral, atau tangki air ke lantai atas." },
+                { title: "Pemasangan Struktur Baja & Jembatan", desc: "Mengangkat rangka baja, balok girder, atau komponen jembatan moduler dengan presisi tinggi." },
+                { title: "Pabrik & Gudang", desc: "Memasang mesin produksi, generator, boiler, tangki penyimpanan, atau memindahkan kontainer besar." },
+                { title: "Proyek Infrastruktur", desc: "Menurunkan box culvert, pipa besar (PDAM, gas), atau memasang tiang lampu jalan dan rambu tol." },
+                { title: "Perbaikan Fasilitas Tinggi", desc: "Mengganti unit AC gedung, memperbaiki atap, atau memasang papan reklame di ketinggian." },
+                { title: "Pelabuhan & Logistik", desc: "Bongkar muat mesin berat, kendaraan besar, atau kontainer dari truk ke area tertentu." },
+                { title: "Penanganan Kecelakaan & Darurat", desc: "Mengangkat kendaraan yang terguling di jalan, mengevakuasi pohon tumbang, atau menyelamatkan orang dari tempat sempit." },
+                { title: "Instalasi Energi", desc: "Memasang turbin angin skala kecil, panel surya di atap gedung, atau peralatan gardu listrik." },
+                { title: "Event & Pertunjukan", desc: "Memasang tata suara, lampu sorot besar, atau struktur panggung outdoor." },
+                { title: "Industri Migas & Pertambangan", desc: "Memindahkan pompa, pipa, atau modul processing unit di area terbatas." }
+            ];
+
+            return (
+                <section id="layanan" className="py-20 bg-slate-50">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <div className="text-center max-w-3xl mx-auto mb-16">
+                            <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-4">Keunggulan & Penggunaan Crane Mobile</h2>
+                            <p className="text-slate-600">Sewa crane mobile umumnya digunakan untuk berbagai keperluan yang membutuhkan pengangkatan, pemindahan, dan pemasangan material berat di ketinggian atau lokasi yang sulit dijangkau.</p>
+                            <p className="text-slate-600 mt-4 font-medium">Keuntungan crane mobile dibandingkan crane tetap adalah mobilitasnya: bisa berpindah antar lokasi, tidak perlu rel atau pondasi khusus, dan cocok untuk proyek dengan durasi pendek atau akses terbatas.</p>
+                        </div>
+
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            {services.map((s, idx) => (
+                                <div key={idx} className="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-slate-100">
+                                    <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                                        <TruckIcon className="text-primary w-6 h-6" />
+                                    </div>
+                                    <h3 className="text-lg font-bold text-secondary mb-2">{s.title}</h3>
+                                    <p className="text-slate-600 text-sm leading-relaxed">{s.desc}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const Gallery = () => {
+            const images = [
+                { src: "https://blessconindonesia.com/app/image/kato-crane.webp", title: "Kato Crane" },
+                { src: "https://blessconindonesia.com/app/image/tadado-crane.webp", title: "Tadano Crane" },
+                { src: "https://blessconindonesia.com/app/image/truck-loader.webp", title: "Truck Loader Crane" }
+            ];
+
+            return (
+                <section className="py-20 bg-white">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-12 text-center">Galeri Armada Kami</h2>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            {images.map((img, idx) => (
+                                <div key={idx} className="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3]">
+                                    <img src={img.src} alt={img.title} className="w-full h-full object-contain p-4 bg-slate-100 transition-transform duration-500 group-hover:scale-105" />
+                                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                        <h3 className="text-white font-bold text-xl">{img.title}</h3>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const OrderingProcess = () => {
+            const steps = [
+                { num: 1, title: "Pesan Melalui WA / HP", desc: "Hubungi CS Ibu Ayu untuk ketersediaan unit." },
+                { num: 2, title: "Konsultasi Spesifikasi", desc: "Tanya jawab detail kebutuhan dan lokasi proyek." },
+                { num: 3, title: "Penawaran Harga", desc: "Kesepakatan harga yang transparan dan kompetitif." },
+                { num: 4, title: "Pembayaran DP", desc: "Perhitungan dan pembayaran uang muka diawal." },
+                { num: 5, title: "Pengiriman Unit", desc: "Unit crane dikirim menuju lokasi proyek Anda." },
+                { num: 6, title: "Pelunasan", desc: "Unit sampai lokasi dan pembayaran sisa invoice." }
+            ];
+
+            return (
+                <section className="py-20 bg-secondary text-white">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Cara Pemesanan Sewa Crane</h2>
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            {steps.map((step) => (
+                                <div key={step.num} className="flex gap-4 items-start">
+                                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary text-white font-bold flex items-center justify-center text-xl">
+                                        {step.num}
+                                    </div>
+                                    <div>
+                                        <h3 className="text-xl font-bold mb-2">{step.title}</h3>
+                                        <p className="text-slate-300">{step.desc}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                        <div className="text-center mt-12">
+                            <p className="text-lg mb-6">Info Harga Terbaru Bisa Langsung Hubungi CS Ibu Ayu</p>
+                            <a href="https://wa.me/6285641990332" className="inline-block bg-primary hover:bg-amber-600 text-white px-8 py-3 rounded-full font-bold transition-all">
+                                Hubungi Sekarang
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const CoverageArea = () => {
+            const areas = {
+                "Bandung Barat": ["Batujajar", "Cihampelas", "Cikalongwetan", "Cililin", "Cipatat", "Cipeundeuy", "Cipongkor", "Cisarua", "Gununghalu", "Lembang", "Ngamprah", "Padalarang", "Parongpong", "Rongga", "Saguling", "Sindangkerta"],
+                "Bandung": ["Andir", "Antapani", "Arcamanik", "Astana Anyar", "Babakan Ciparay", "Bandung Kidul", "Bandung Kulon", "Bandung Wetan", "Batununggal", "Bojongloa Kaler", "Bojongloa Kidul", "Buahbatu", "Cibeunying Kaler", "Cibeunying Kidul", "Cibiru", "Cicendo", "Cidadap", "Cinambo", "Coblong", "Gedebage", "Kiaracondong", "Lengkong", "Mandalajati", "Panyileukan", "Rancasari", "Regol", "Sukajadi", "Sukasari", "Sumur Bandung", "Ujung Berung"],
+                "Jabodetabek": ["Jakarta Pusat", "Jakarta Selatan", "Jakarta Barat", "Jakarta Utara", "Jakarta Timur", "Bogor", "Depok", "Tangerang", "Bekasi"],
+                "Jawa Barat Lainnya": ["Cimahi", "Garut", "Tasikmalaya", "Cianjur", "Karawang", "Purwakarta", "Subang", "Sumedang", "Indramayu", "Majalengka", "Kuningan", "Cirebon", "Sukabumi", "Ciamis", "Banjar", "Pangandaran"]
+            };
+
+            return (
+                <section id="area" className="py-20 bg-slate-50">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-4">Area Layanan Kami</h2>
+                            <p className="text-slate-600">Melayani sewa crane di seluruh kecamatan Kabupaten/Kota Jawa Barat & Jabodetabek.</p>
+                        </div>
+
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                            {Object.entries(areas).map(([region, districts]) => (
+                                <div key={region} className="bg-white rounded-xl p-6 border border-slate-100 hover:border-primary/30 transition-colors shadow-sm">
+                                    <h3 className="font-bold text-lg text-secondary mb-4 flex items-center gap-2">
+                                        <MapPinIcon size={18} className="text-primary" /> {region}
+                                    </h3>
+                                    <div className="max-h-60 overflow-y-auto pr-2 prose-custom text-sm text-slate-600 space-y-1">
+                                        {districts.map((d, i) => (
+                                            <div key={i} className="flex items-start gap-2">
+                                                <span className="w-1.5 h-1.5 bg-primary rounded-full mt-1.5 flex-shrink-0"></span>
+                                                {d}
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const FAQ = () => {
+            const [openIndex, setOpenIndex] = useState(null);
+            const faqs = [
+                { q: "Berapa harga rental truck crane di Bandung Barat?", a: "Harga sewa crane di Bandung Barat bervariasi tergantung jenis crane (5 ton - 100 ton), durasi sewa (harian/bulanan), dan lokasi proyek. Untuk penawaran harga terbaik, silakan hubungi CS Ibu Ayu via WhatsApp." },
+                { q: "Apakah harga sudah termasuk operator?", a: "Ya, layanan kami sudah termasuk operator profesional bersertifikat K3 untuk memastikan keamanan dan efisiensi kerja." },
+                { q: "Berapa lama minimal pemesanan?", a: "Kami melayani sewa harian dan bulanan. Minimal pemesanan biasanya 1 hari kerja (8-10 jam efektif), namun bisa disesuaikan dengan kebutuhan proyek Anda." },
+                { q: "Apakah Raja Crane melayani proyek di luar kota?", a: "Tentu, kami melayani area Jawa Barat dan Jabodetabek. Biaya mobilisasi akan disesuaikan dengan jarak lokasi proyek dari basecamp kami." },
+                { q: "Bagaimana sistem pembayarannya?", a: "Sistem pembayaran kami transparan. Biasanya memerlukan DP di awal sebagai tanda jadi, dan pelunasan dilakukan setelah unit sampai di lokasi atau sesuai kesepakatan invoice." }
+            ];
+
+            return (
+                <section className="py-20 bg-white">
+                    <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+                        <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-12 text-center">FAQ Rental Truck Crane Bandung Barat</h2>
+                        <div className="space-y-4">
+                            {faqs.map((faq, idx) => (
+                                <div key={idx} className="border border-slate-200 rounded-xl overflow-hidden">
+                                    <button 
+                                        onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
+                                        className="w-full flex justify-between items-center p-6 text-left bg-slate-50 hover:bg-slate-100 transition-colors"
+                                    >
+                                        <span className="font-bold text-secondary pr-4">{faq.q}</span>
+                                        <ChevronDownIcon className={`text-primary transition-transform ${openIndex === idx ? 'rotate-180' : ''}`} />
+                                    </button>
+                                    {openIndex === idx && (
+                                        <div className="p-6 bg-white text-slate-600 border-t border-slate-100 animate-fade-in-up">
+                                            {faq.a}
+                                        </div>
+                                    )}
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const Testimonials = () => {
+            const reviews = [
+                { name: "Budi Santoso", role: "Kontraktor Gedung", text: "Pelayanan Raja Crane sangat memuaskan. Unit crane datang tepat waktu dan operatonya sangat profesional dalam mengangkat material ke lantai 3." },
+                { name: "PT. Maju Jaya", role: "Manajer Pabrik", text: "Kami sering sewa crane di sini untuk maintenance mesin pabrik di Bandung Barat. Harganya kompetitif dan armadanya selalu terawat. Recommended!" },
+                { name: "Andi Wijaya", role: "Pengembang Properti", text: "Respon CS Ibu Ayu sangat cepat. Proses pemesanan mudah dan transparan. Sangat membantu proyek jembatan kami yang butuh alat angkat cepat." }
+            ];
+
+            return (
+                <section className="py-20 bg-slate-50">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <h2 className="text-3xl md:text-4xl font-bold text-secondary mb-12 text-center">Testimoni Kepuasan Pelanggan</h2>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                            {reviews.map((r, idx) => (
+                                <div key={idx} className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 relative">
+                                    <div className="flex text-primary mb-4">
+                                        {[1,2,3,4,5].map(s => <StarIcon key={s} size={20} />)}
+                                    </div>
+                                    <p className="text-slate-600 mb-6 italic">"{r.text}"</p>
+                                    <div>
+                                        <h4 className="font-bold text-secondary">{r.name}</h4>
+                                        <p className="text-sm text-slate-500">{r.role}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            );
+        };
+
+        const Article = () => {
+            return (
+                <section id="artikel" className="py-20 bg-white">
+                    <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+                        <article className="prose prose-lg prose-slate mx-auto">
+                            <h1 className="text-3xl md:text-5xl font-bold text-secondary mb-8 text-center">Rental Truck Crane Bandung Barat: Solusi Efisien untuk Konstruksi & Industri</h1>
+                            
+                            <p className="lead text-xl text-slate-600 mb-6">
+                                Bandung Barat, dengan topografi yang bervariasi dari dataran hingga perbukitan, menuntut dukungan infrastruktur yang handal. Dalam dinamika pembangunan di wilayah ini, <strong>rental truck crane Bandung Barat</strong> menjadi kebutuhan vital bagi kontraktor, perusahaan manufaktur, hingga pengembang properti. Memilih alat berat yang tepat bukan hanya soal kekuatan, tapi juga ketangkasan dan efisiensi biaya. Di Raja Crane, kami hadir sebagai mitra strategis Anda dengan menyediakan armada crane modern yang siap mendukung berbagai skala proyek, mulai dari pembangunan pabrik di kawasan industri hingga konstruksi gedung di pusat kota.
+                            </p>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Mengapa Rental Truck Crane Bandung Barat Sangat Penting?</h2>
+                            <p>
+                                Wilayah Bandung Barat memiliki karakteristik unik. Dengan adanya kawasan industri seperti KIIC (Kawasan Industri Indramayu CIKON - perbatasan), Subang Smart Polytanic City (dekat), dan area pertanian yang luas, kebutuhan akan alat angkat berat sangat tinggi. Namun, tidak semua proyek membutuhkan kepemilikan alat. Di sinilah <strong>rental truck crane</strong> menjadi solusi paling logis.
+                            </p>
+                            <p>
+                                Pertama, <strong>efisiensi biaya</strong>. Membeli crane membutuhkan modal investasi yang sangat besar, belum lagi biaya perawatan rutin, penyimpanan, dan depresiasi nilai aset. Dengan menyewa di Raja Crane, Anda hanya membayar saat alat digunakan (pay-per-use). Ini sangat menguntungkan untuk proyek dengan durasi tertentu atau kebutuhan mendadak.
+                            </p>
+                            <p>
+                                Kedua, <strong>fleksibilitas armada</strong>. Proyek di Bandung Barat bervariasi. Ada yang butuh crane kecil 5 ton untuk bongkar muat di gudang, ada pula yang butuh crane raksasa 100 ton untuk pemasangan struktur jembatan atau modul pabrik. Raja Crane menyediakan berbagai pilihan kapasitas (5, 8, 10, 20, 25, 50, 75, hingga 100 ton) sehingga Anda bisa memilih alat yang paling pas dengan beban kerja, tanpa over-spec yang membuang biaya.
+                            </p>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Aplikasi Nyata Sewa Crane di Lapangan Bandung Barat</h2>
+                            <p>
+                                Layanan rental truck crane dari Raja Crane dapat diaplikasikan untuk berbagai skenario pekerjaan di Bandung Barat dan sekitarnya:
+                            </p>
+                            <ul className="list-disc pl-6 space-y-2 mb-6">
+                                <li><strong>Industri Manufaktur & Pabrik:</strong> Memindahkan pompa, pipa, atau modul processing unit di area terbatas seperti pabrik otomotif atau tekstil di Bandung Barat. Crane mobile sangat krusial di sini karena akses yang seringkali terbatas di dalam area pabrik.</li>
+                                <li><strong>Proyek Konstruksi Gedung:</strong> Mengangkat material seperti baja ringan, kolom beton pracetak, panel kaca fasad, AC sentral, atau tangki air ke lantai atas. Sangat berguna untuk pembangunan ruko, pasar, atau perumahan di kota Bandung Barat.</li>
+                                <li><strong>Pemasangan Struktur Baja & Jembatan:</strong> Mengangkat rangka baja, balok girder, atau komponen jembatan moduler. Presisi tinggi sangat dibutuhkan di sini, terutama untuk proyek jalan tol yang melintasi Bandung Barat.</li>
+                                <li><strong>Pabrik & Gudang:</strong> Memasang mesin produksi, generator, boiler, tangki penyimpanan, atau memindahkan kontainer besar. Seringkali pabrik hanya butuh crane saat ada mesin baru datang atau maintenance tahunan.</li>
+                                <li><strong>Proyek Infrastruktur:</strong> Menurunkan box culvert, pipa besar (PDAM, gas), atau memasang tiang lampu jalan dan rambu tol di jalur pantura.</li>
+                                <li><strong>Perbaikan Fasilitas Tinggi:</strong> Mengganti unit AC gedung, memperbaiki atap, atau memasang papan reklame di ketinggian.</li>
+                                <li><strong>Pelabuhan & Logistik:</strong> Bongkar muat mesin berat, kendaraan besar, atau kontainer dari truk ke area tertentu di wilayah pesisir utara.</li>
+                                <li><strong>Penanganan Kecelakaan & Darurat:</strong> Mengangkat kendaraan yang terguling di jalan, mengevakuasi pohon tumbang, atau menyelamatkan orang dari tempat sempit.</li>
+                                <li><strong>Instalasi Energi:</strong> Memasang turbin angin skala kecil, panel surya di atap gedung, atau peralatan gardu listrik.</li>
+                                <li><strong>Event & Pertunjukan:</strong> Memasang tata suara, lampu sorot besar, atau struktur panggung outdoor untuk acara budaya atau perayaan di Bandung Barat.</li>
+                            </ul>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Keuntungan Crane Mobile Dibandingkan Crane Tetap</h2>
+                            <p>
+                                Keuntungan crane mobile dibandingkan crane tetap adalah mobilitasnya: bisa berpindah antar lokasi, tidak perlu rel atau pondasi khusus, dan cocok untuk proyek dengan durasi pendek atau akses terbatas. Biasanya penyewaan menyertakan operator dan rigger (jika diperlukan). Di wilayah Bandung Barat yang tanahnya bervariasi dari tanah keras hingga tanah lunak di area persawahan, kemampuan mobile crane untuk menyesuaikan posisi dengan outrigger adalah keunggulan mutlak.
+                            </p>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Faktor Penentu Harga Sewa Crane</h2>
+                            <p>
+                                Harga sewa crane di Bandung Barat tidak bersifat flat, melainkan dipengaruhi oleh beberapa variabel teknis yang perlu Anda pahami agar dapat menganggarkan biaya dengan tepat:
+                            </p>
+                            <ol className="list-decimal pl-6 space-y-2 mb-6">
+                                <li><strong>Kapasitas Crane:</strong> Crane 5 ton tentu memiliki tarif yang berbeda dengan crane 100 ton. Semakin besar kapasitas angkut dan jangkauan (radius), semakin tinggi tarifnya karena teknologi dan perawatan yang lebih kompleks.</li>
+                                <li><strong>Lokasi Proyek:</strong> Aksesibilitas lokasi di Bandung Barat sangat mempengaruhi harga. Jika lokasi berada di area perkebunan, pesisir, atau gang sempit di kota, mungkin diperlukan waktu setup lebih lama atau crane dengan spesifikasi khusus (seperti long boom), yang dapat mempengaruhi tarif.</li>
+                                <li><strong>Durasi Penyewaan:</strong> Kami menawarkan fleksibilitas sewa harian, mingguan, hingga bulanan. Umumnya, sewa dalam jangka waktu panjang (bulanan) akan mendapatkan harga satuan yang lebih ekonomis dibandingkan sewa harian.</li>
+                                <li><strong>Jenis Pekerjaan:</strong> Pekerjaan standar seperti mengangkat balok beton mungkin memiliki tarif berbeda dengan pekerjaan yang membutuhkan presisi tinggi atau kondisi tanah yang sulit (memerlukan matras besi tambahan).</li>
+                            </ol>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Standar Keamanan Raja Crane</h2>
+                            <p>
+                                Keamanan adalah prioritas nomor satu. Setiap unit crane yang kami sewakan telah melalui pemeriksaan berkala (checklist harian). Operator kami bukan sekadar bisa menyetir, tapi memiliki sertifikasi K3 (Keselamatan dan Kesehatan Kerja) yang valid. Mereka paham tabel beban (load chart), cara setting outrigger di tanah yang tidak rata, dan komunikasi isyarat tangan (hand signal) yang standar.
+                            </p>
+                            <p>
+                                Kami juga menyediakan rigger (tukang tali) jika proyek Anda membutuhkan pengikatan beban yang kompleks. Ini memastikan material tidak jatuh atau bergeser saat diangkat, melindungi aset proyek dan keselamatan pekerja di bawah.
+                            </p>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Tips Memilih Penyedia Sewa Crane</h2>
+                            <p>
+                                Jangan tergiur harga murah tapi mengabaikan kualitas. Crane yang sering breakdown di tengah proyek bisa menyebabkan kerugian waktu yang jauh lebih besar daripada selisih harga sewa. Pastikan penyedia memiliki unit cadangan (backup unit) jika terjadi kerusakan mendadak. Di Raja Crane, kami memiliki armada yang cukup banyak untuk menjamin ketersediaan unit.
+                            </p>
+                            <p>
+                                Selain itu, perhatikan responsivitas customer service. Proyek konstruksi seringkali mendadak. Ketika Anda butuh crane besok pagi, apakah vendor bisa mengirim unit hari ini? Ibu Ayu dan tim CS kami siap merespon kebutuhan mendesak Anda 24/7.
+                            </p>
+
+                            <h2 className="text-2xl font-bold text-secondary mt-8 mb-4">Kesimpulan</h2>
+                            <p>
+                                <strong>Rental truck crane di Bandung Barat</strong> bersama Raja Crane adalah investasi cerdas untuk kelancaran proyek Anda. Dengan armada modern, operator berpengalaman, dan harga yang bersahabat, kami siap menjadi tulang punggung operasional alat berat Anda. Fleksibilitas sewa memungkinkan Anda mengelola arus kas proyek dengan lebih baik tanpa terbebani aset tetap. Jangan ragu untuk berkonsultasi mengenai spesifikasi teknis yang Anda butuhkan. Hubungi CS Ibu Ayu sekarang juga untuk mendapatkan penawaran harga sewa crane terbaik yang disesuaikan dengan kebutuhan spesifik proyek Anda di Bandung Barat dan seluruh Jawa Barat.
+                            </p>
+                        </article>
+                    </div>
+                </section>
+            );
+        };
+
+        const Footer = () => {
+            return (
+                <footer id="kontak" className="bg-secondary text-white pt-16 pb-8 border-t border-slate-700">
+                    <div className="container mx-auto px-4 md:px-6">
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                            <div>
+                                <div className="flex items-center gap-2 mb-6">
+                                    <img src="https://blessconindonesia.com/app/image/logo-crane.webp" alt="Raja Crane Logo" className="h-10 w-auto bg-white p-1 rounded" />
+                                    <span className="text-2xl font-bold tracking-tight">RAJA CRANE</span>
+                                </div>
+                                <p className="text-slate-400 leading-relaxed mb-6">
+                                    Partner terpercaya untuk kebutuhan sewa crane di Bandung Barat dan sekitarnya. Mengutamakan keselamatan, ketepatan waktu, dan kepuasan pelanggan.
+                                </p>
+                                <div className="flex gap-4">
+                                    <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+                                        <span className="font-bold">fb</span>
+                                    </div>
+                                    <div className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+                                        <span className="font-bold">ig</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 className="text-lg font-bold mb-6 border-b border-white/10 pb-2 inline-block">Kontak Kami</h4>
+                                <ul className="space-y-4 text-slate-300">
+                                    <li className="flex items-start gap-3">
+                                        <PhoneIcon size={20} className="text-primary mt-1" />
+                                        <div>
+                                            <p className="font-semibold text-white">Customer Service</p>
+                                            <p>Ibu Ayu</p>
+                                            <a href="tel:+6285641990332" className="hover:text-primary transition-colors">+62 856-4199-0332</a>
+                                        </div>
+                                    </li>
+                                    <li className="flex items-start gap-3">
+                                        <MapPinIcon size={20} className="text-primary mt-1" />
+                                        <div>
+                                            <p className="font-semibold text-white">Office Marketing</p>
+                                            <p>Jl. A.H. Nasution No. 57, Bandung</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h4 className="text-lg font-bold mb-6 border-b border-white/10 pb-2 inline-block">Jam Operasional</h4>
+                                <ul className="space-y-2 text-slate-300">
+                                    <li className="flex justify-between">
+                                        <span>Senin - Sabtu</span>
+                                        <span className="text-white font-medium">07:00 - 17:00</span>
+                                    </li>
+                                    <li className="flex justify-between">
+                                        <span>Minggu / Libur</span>
+                                        <span className="text-white font-medium">By Appointment</span>
+                                    </li>
+                                    <li className="mt-4 text-sm text-slate-400 italic">
+                                        *Layanan darurat tersedia 24 jam untuk proyek kritis.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div className="border-t border-white/10 pt-8 text-center text-slate-500 text-sm">
+                            <p>© 2026 Raja Crane. All rights reserved. Built with React & Tailwind.</p>
+                        </div>
+                    </div>
+                </footer>
+            );
+        };
+
+        const WhatsAppWidget = () => {
+            return (
+                <a 
+                    href="https://wa.me/6285641990332?text=Halo%20Ibu%20Ayu,%20saya%20tertarik%20rental%20truck%20crane%20di%20Bandung%20Barat" 
+                    className="whatsapp-float"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Chat WhatsApp"
+                >
+                    <WhatsAppIcon size={32} />
+                    <span className="tooltip">Chat Ibu Ayu</span>
+                </a>
+            );
+        };
+
+        const App = () => {
+            return (
+                <div className="min-h-screen bg-slate-50">
+                    <Navbar />
+                    <Hero />
+                    <About />
+                    <Services />
+                    <Gallery />
+                    <OrderingProcess />
+                    <CoverageArea />
+                    <FAQ />
+                    <Testimonials />
+                    <Article />
+                    <Footer />
+                    <WhatsAppWidget />
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
+
